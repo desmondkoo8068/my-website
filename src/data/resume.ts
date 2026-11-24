@@ -51,10 +51,10 @@ export const resume: Resume = {
 
   // Newest first. Set hidden: true on any game to take it off the page.
   games: [
-    { name: 'Bots of Fortune', url: 'https://m13.kingdomhall729.com/games/CZyh4FO_OF/index.html?test=1&currency=usd', cover: game('bots-of-fortune.webp') },
-    { name: 'Pigs of Fortune', url: 'https://m13.kingdomhall729.com/games/d2_ze1tdrZ/index.html?test=1&currency=usd', cover: game('pigs-of-fortune.webp') },
-    { name: 'Aztec Rush Bonanza', url: 'https://m13.kingdomhall729.com/games/ZAtsqdNx4B/index.html?test=1&currency=usd', cover: game('aztec-rush-bonanza.webp') },
-    { name: 'Bengal Legend 500', url: 'https://m13.kingdomhall729.com/games/uHd7EJ25ca/index.html?test=1&currency=usd', cover: game('bengal-legend.webp') },
+    { name: 'Bots of Fortune', url: 'https://m13.kingdomhall729.com/games/8IzQjj09pz/index.html?test=1&currency=usd', cover: game('bots-of-fortune.webp') },
+    { name: 'Pigs of Fortune', url: 'https://m13.kingdomhall729.com/games/47jYeUNPFO/index.html?test=1&currency=usd', cover: game('pigs-of-fortune.webp') },
+    { name: 'Aztec Rush Bonanza', url: 'https://m13.kingdomhall729.com/games/AMFSFh9_qM/index.html?test=1&currency=usd', cover: game('aztec-rush-bonanza.webp') },
+    { name: 'Bengal Legend 500', url: 'https://m13.kingdomhall729.com/games/LmVnEXL7Qb/index.html?test=1&currency=usd', cover: game('bengal-legend.webp') },
     { name: 'Wonder Ace', url: 'https://m13.ns86.kingdomhall729.com/games/dnrFpuKVaz/index.html?test=1&currency=usd', cover: game('wonder-ace.webp') },
     { name: 'Tides of Fortune', url: 'https://m13.ns86.kingdomhall729.com/games/ydILHIYCKp/index.html?test=1&currency=usd', cover: game('tides-of-fortune.webp') },
     { name: 'Flame of Fortune', url: 'https://m13.ns86.kingdomhall729.com/games/zvnbN51owO/index.html?test=1&currency=usd', cover: game('flame-of-fortune.webp') },
