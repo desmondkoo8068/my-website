@@ -62,6 +62,8 @@ export interface Resume {
   facts: { label: string; value: string }[];
   tracks: Track[];
   projects: Project[];
+  /** Personal projects built outside client work. */
+  sideProjects: Project[];
   games: Game[];
   experience: Job[];
   education: Study[];

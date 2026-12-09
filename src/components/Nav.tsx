@@ -4,6 +4,7 @@ const LINKS = [
   { href: '#experience', label: 'Experience' },
   { href: '#games', label: 'Games' },
   { href: '#work', label: 'Client sites' },
+  { href: '#side-projects', label: 'Side projects' },
   { href: '#skills', label: 'Skills' },
   { href: '#contact', label: 'Contact' },
 ];

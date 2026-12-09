@@ -5,6 +5,7 @@ import { Experience } from './components/Experience';
 import { Games } from './components/Games';
 import { Hero } from './components/Hero';
 import { Nav } from './components/Nav';
+import { SideProjects } from './components/SideProjects';
 import { Skills } from './components/Skills';
 import { Work } from './components/Work';
 import { resume } from './data/resume';
@@ -22,6 +23,7 @@ export default function App() {
         <Experience />
         <Games />
         <Work />
+        <SideProjects />
         <Skills />
         <Education />
         <Contact />

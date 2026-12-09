@@ -49,6 +49,18 @@ export const resume: Resume = {
     { name: 'PS9 City', url: 'https://ps9city.esoft8888.com/', kind: 'Gaming platform', status: 'Staging', logo: logo('ps9-logo.png') },
   ],
 
+  // Things built in my own time. Same row style as the client sites.
+  sideProjects: [
+    {
+      name: 'WeGame Portal',
+      url: 'https://wegame-portal.vercel.app/',
+      kind: 'Game store mockup with cart, search and login · Next.js, Redux Toolkit, PWA',
+      status: 'Live',
+      logo: logo('wegame-logo.svg'),
+      logoTone: 'dark',
+    },
+  ],
+
   // Newest first. Set hidden: true on any game to take it off the page.
   games: [
     { name: 'Bots of Fortune', url: 'https://m13.kingdomhall729.com/games/8IzQjj09pz/index.html?test=1&currency=usd', cover: game('bots-of-fortune.webp') },
